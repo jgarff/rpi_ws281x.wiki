@@ -16,7 +16,7 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
   Note:  You can only connect 2 strings of LEDs, one on each channel.  You must make sure to configure the channel properly in software, otherwise it will not work.  Changing the pin number alone in the examples are not enough.
 
 * **What signal frequencies are supported?**  
-  Right now, 800kHz is the best frequency to use though others have been known to work.  The signal must be relatively clean, so please use a level shifter and small resistor to clean the signal.  See the Adafruit write-up for more information.
+  Right now, 800kHz is the best frequency to use, but others have been known to work.  The signal must be relatively clean, so please use a level shifter and small resistor to clean the signal.  See the Adafruit write-up for more information.
 
 * **How many strings of LEDs can be driven?**  
   Two.  The BCM2835 has two PWM channels.  One string can be driven from each channel.
