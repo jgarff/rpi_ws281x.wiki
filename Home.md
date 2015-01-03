@@ -18,6 +18,9 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 * **What signal frequencies are supported?**  
   Right now, 800kHz is the best frequency to use though others have been known to work.  The signal must be relatively clean, so please use a level shifter and small resistor to clean the signal.  See the Adafruit write-up for more information.
 
+* **How many strings of LEDs can be driven?**  
+  Two.  The BCM2835 has two PWM channels.  One string can be driven from each channel.
+
 * **How many LEDs can be driven per channel?**  
   Any number of LEDs can be driven, but the refresh rate goes down as the number of LEDs go up.  Users have reported successfully driving several thousand LEDs per channel.  A rough estimate can be calculated with:  
     `Frame Rate = 800000 / 24 / Number of LEDs`    
