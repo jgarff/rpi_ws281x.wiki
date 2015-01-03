@@ -2,7 +2,7 @@
 
 The BCM2835 in the Raspberry Pi has a PWM module that is well suited to driving individually controllable WS281X LEDs. Using the DMA, PWM FIFO, and serial mode in the PWM controller, this library can be used to control almost any number of WS281X LEDs in a chain connected to the PWM output pin.
 
-Please see this great [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi/overview) documentation from Adafruit.
+Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi/overview) documentation from Adafruit.  Thanks to Tony DiCola for this great write-up.
 
 # FAQ
 
