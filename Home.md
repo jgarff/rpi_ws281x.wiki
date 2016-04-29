@@ -25,17 +25,15 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 
 * **What boards does this library support?**
   Only official Raspberry Pi boards running Linux which are based on Broadcom SOCs.  This includes:
-  Model A
-  Model A+
-  Model B
-  Model B+
-  Compute Modules
-  Pi Zeros
-  Pi 2s
+  Model A and A+,
+  Model B and B+,
+  Compute Modules,
+  Pi Zeros,
+  Pi 2s,
   Pi 3s
   
 * **Can this library support other boards?**
-  It's possible that other boards could be supported, but only if they use the same Broadcom SOCs.  This library relies on specific PWM and DMA logic found only in these parts.  
+  Probably not.  It's possible that other boards could be supported, but only if they use the same Broadcom SOCs.  This library relies on specific PWM and DMA hardware logic found only in these parts.  Supporting other chipsets is possible, but is outside the scope of this library.
 
   Note:  You must make sure to configure the channel properly in software.  Changing the pin number alone in the examples are not enough.
 
