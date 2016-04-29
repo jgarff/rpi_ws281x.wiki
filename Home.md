@@ -15,6 +15,8 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 * **How many strings of LEDs can be driven?**  
   Two.  The BCM2835 has two PWM channels.  One string can be driven from each channel.
 
+  Note:  You must make sure to configure the channel properly in software.  Changing the pin number alone in the examples are not enough.
+
 * **How many LEDs can be driven per channel?**  
   Any number of LEDs can be driven, but the refresh rate goes down as the number of LEDs go up.  Users have reported successfully driving several thousand LEDs per channel.  A rough estimate can be calculated with:  
     `Frame Rate = 800000 / 24 / Number of LEDs`    
@@ -32,10 +34,8 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
   Pi 2s,
   and Pi 3s.
   
-* **Can this library support other boards?**
-  Probably not.  It's possible that future official raspberry Pis will be supported, but only if they use the same or compatible Broadcom SOCs.  This library relies on specific PWM, DMA and VideoCore logic found only in these parts.  Supporting other chipsets is possible, but is outside the scope of this library.
-
-  Note:  You must make sure to configure the channel properly in software.  Changing the pin number alone in the examples are not enough.
+* **Can this library support other boards, such as the NanoPi?**
+  Probably not.  It's possible that future official Raspberry Pis will be supported, but only if they use the same or compatible Broadcom SOCs.  This library relies on specific PWM, DMA and VideoCore logic found only in these parts.  Supporting other chipsets is outside the scope of this library.
 
 
 # Links
