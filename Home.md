@@ -21,8 +21,22 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 
 * **Which GPIOs can I use to connect the LEDs?**  
   Channel 0 - 12, 18  
-  Channel 1 - 13, 19  (only available on B+)  
+  Channel 1 - 13, 19  (only available on B+)
+
+* **What boards does this library support?**
+  Only official Raspberry Pi boards running Linux which are based on Broadcom SOCs.  This includes:
+  Model A
+  Model A+
+  Model B
+  Model B+
+  Compute Modules
+  Pi Zeros
+  Pi 2s
+  Pi 3s
   
+* **Can this library support other boards?**
+  It's possible that other boards could be supported, but only if they use the same Broadcom SOCs.  This library relies on specific PWM and DMA logic found only in these parts.  
+
   Note:  You must make sure to configure the channel properly in software.  Changing the pin number alone in the examples are not enough.
 
 
