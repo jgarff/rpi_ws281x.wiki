@@ -30,10 +30,10 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
   Compute Modules,
   Pi Zeros,
   Pi 2s,
-  Pi 3s
+  and Pi 3s.
   
 * **Can this library support other boards?**
-  Probably not.  It's possible that other boards could be supported, but only if they use the same Broadcom SOCs.  This library relies on specific PWM and DMA hardware logic found only in these parts.  Supporting other chipsets is possible, but is outside the scope of this library.
+  Probably not.  It's possible that future official raspberry Pis will be supported, but only if they use the same or compatible Broadcom SOCs.  This library relies on specific PWM, DMA and VideoCore logic found only in these parts.  Supporting other chipsets is possible, but is outside the scope of this library.
 
   Note:  You must make sure to configure the channel properly in software.  Changing the pin number alone in the examples are not enough.
 
