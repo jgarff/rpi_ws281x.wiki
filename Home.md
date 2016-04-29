@@ -21,7 +21,7 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 
 * **Which GPIOs can I use to connect the LEDs?**  
   Channel 0 - 12, 18  
-  Channel 1 - 13, 19  (only available on B+)
+  Channel 1 - 13, 19  (only available on B+ and later)
 
 * **What boards does this library support?**
   Only official Raspberry Pi boards running Linux which are based on Broadcom SOCs.  This includes:
