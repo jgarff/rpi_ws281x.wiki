@@ -37,6 +37,8 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 * **Can this library support other boards, such as the NanoPi?**
   Probably not.  It's possible that future official Raspberry Pis will be supported, but only if they use the same or compatible Broadcom SOCs.  This library relies on specific PWM, DMA and VideoCore logic found only in these parts.  Supporting other chipsets is outside the scope of this library.
 
+* **The LEDs are flickering randomly.  What could cause this?**
+  There are two major causes for this.  First, this library conflicts with the Pis on-board analog audio.  Unfortunately, there is no way around this as they both use the same PWM chip logic.  You must disable the on-board audio by blacklisting the sound kernel modules.  USB audio devices however work just fine.  Second, the PWM signal might not be making it to the LEDs reliably.  This can be caused by bad power (add capacitors on the Pi's 5v and use a _regulated_ high power 5v power supply), weak signal drive strength (use a level shifter, I use the TXB0104s), too long of signal wire (shorten it, and please don't use wire nuts), electronic interference, or no common ground (connect the grounds between the LEDs and Pi).
 
 # Links
 
