@@ -47,7 +47,7 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 # Projects Using this Library
 
 * [PWM Level Shifter Hat](https://www.oshpark.com/shared_projects/4QrWfxen)
-![Order from Osh Park](https://www.oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png)
+![Order from Osh Park](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/b860c5ee702d8b8bf264f3409d85f6ac.png)
 * [Word Clock](https://github.com/bk1285/rpi_wordclock)
 
 Please e-mail me if you would like your project included in this list.
