@@ -43,6 +43,7 @@ Please see the [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-
 # Links
 
 * [NeoPixels on Raspberry Pi](https://learn.adafruit.com/neopixels-on-raspberry-pi/overview)
+* [PWM Level Shifter Hat](https://www.oshpark.com/shared_projects/4QrWfxen)
 
 # Projects Using this Library
 
