@@ -21,11 +21,18 @@ could.
   > $ sudo apt install raspi-utils
 
 ## Building the Kernel Driver
+* Check out the pi5 branch
+  > $ git checkout pi5
+* Go into the rp1_ws281x_pwm subdirectory.
+  > $ cd rp1_ws281x_pwm
+* Build the kernel module.
+  > $ make
 
 ## Building Device Tree Overlay
+* Build the device tree overlay
+  > $ ./dts.sh
 
-## Running
-* Go into the rp1_ws281x_pwm subdirectory.
+## Loading the Kernel Driver
 * Loading the kernel module from the driver directory.
   > $ sudo insmod ./rp1_ws281x_pwm.ko
 * Loading the device tree overlay.  This will initialize the device.
