@@ -54,5 +54,5 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
 * From the base directory, build the library and test program
   > $ cmake . ; make
 * Run the test program
-  > $ ./test
+  > $ sudo ./test
 
