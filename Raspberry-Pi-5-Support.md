@@ -42,7 +42,7 @@ could.
   > $ sudo pinctrl set a3 pn
 
 ## Testing
-* From the base directory, build the library
+* From the base directory, build the library and test program
   > $ cmake . ; make
 * Run the test program
   > $ ./test
