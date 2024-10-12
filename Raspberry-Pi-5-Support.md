@@ -41,3 +41,9 @@ could.
 * Setting up the GPIO (for GPIO 12).
   > $ sudo pinctrl set a3 pn
 
+## Testing
+* From the base directory, build the library
+  > $ cmake . ; make
+* Run the test program
+  > $ ./test
+
