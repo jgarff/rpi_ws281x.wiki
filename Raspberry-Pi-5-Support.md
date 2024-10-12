@@ -29,7 +29,7 @@ could.
 * Build the kernel module.
   > $ make
 
-## Building Device Tree Overlay
+## Building the Device Tree Overlay
 * Build the device tree overlay
   > $ ./dts.sh
 
