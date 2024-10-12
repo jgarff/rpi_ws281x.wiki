@@ -6,6 +6,7 @@ know there has been significant demand for this feature, so I wanted to get this
 could.
 
 ## Requirements
+* Rasbperry Pi OS 64-bit
 * WS281X Pi 5 Development Branch
 * Kernel Header Package
 * Device Tree Compiler
