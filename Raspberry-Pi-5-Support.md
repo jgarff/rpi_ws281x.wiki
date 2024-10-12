@@ -1,7 +1,7 @@
 # Experimental Raspberry Pi 5 Support
 Support for the Raspberry Pi 5 is now available.  Due to significant changes in the Raspberry Pi
 hardware, namely the RP1 chipset, a kernel module is now required.  Currently these instructions
-are for using GPIO 12.  Other pins and more channels will be added to the driver soon.
+are for using GPIO 18.  Other pins and more channels will be added to the driver soon.
 
 There has been significant demand for this feature.  I wanted to get something out as soon as I
 could, so not all features (all channels, inverted signal, etc.) are working yet.
@@ -48,7 +48,7 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
 * Loading the device tree overlay.  This will initialize the device.
   > $ sudo dtoverlay -d . rp1_ws281x_pwm
 * Setting up the GPIO (for GPIO 12).
-  > $ sudo pinctrl set a3 pn
+  > $ sudo pinctrl set 18 a3 pn
 
 ## Testing
 * From the base directory, build the library and test program
