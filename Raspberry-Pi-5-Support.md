@@ -14,6 +14,8 @@ Lastly, this project relates to electricity and electronic hardware.  I take no 
 for damage to person, property, Pi, LEDs, or anything else.  You need to know what you're doing.
 **As always, use at your own risk.**
 
+![](https://private-user-images.githubusercontent.com/8642203/375915128-9c19cc50-b49c-4f55-86f6-531fd4966ab5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg3NTg1MjEsIm5iZiI6MTcyODc1ODIyMSwicGF0aCI6Ii84NjQyMjAzLzM3NTkxNTEyOC05YzE5Y2M1MC1iNDljLTRmNTUtODZmNi01MzFmZDQ5NjZhYjUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAxMiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMTJUMTgzNzAxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZjQ0ZmUzNDM3MWMyNDJmNjc5ZDljN2M4ODY2MTQyYzUwNTM2MmUxODQ0YzVkOTAyNjZiZjg1ZWI1MzQ1YmFlZSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.T1dsoeEpPHyT_n9Ry_SC262Kr9fnmvbR70cfgvhXdxM)
+
 ## Requirements
 * Rasbperry Pi OS 64-bit
 * Repository pi5 branch
