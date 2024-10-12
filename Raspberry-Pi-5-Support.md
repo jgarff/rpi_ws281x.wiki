@@ -7,7 +7,7 @@ could.
 
 ## Requirements
 * Rasbperry Pi OS 64-bit
-* WS281X Pi 5 Development Branch
+* Repository pi5 branch
 * Kernel Header Package
 * Device Tree Compiler
 * Device Tree Overlay
