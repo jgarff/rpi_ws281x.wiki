@@ -11,8 +11,9 @@ Unfortunately I don't have much time to work through hardware setup issues.  It'
 a working setup on a prior Raspberry Pi model before attempting to use the Pi5.  The hardware
 setup is the same.  This will help us focus on Pi 5 specific issues.  Thanks.
 
-Lastly, I take no responsibility for damage to person, property, Pi, or LEDs.  As always,
-use at your own risk.
+Lastly, this project relates to electricity and electronic hardware.  I take no responsibility
+for damage to person, property, Pi, or LEDs.  You need to know what you're doing.  As always, use
+at your own risk.
 
 ## Requirements
 * Rasbperry Pi OS 64-bit
