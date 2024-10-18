@@ -56,7 +56,7 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
   |     19 |      a2 |           3 |
 
 ## Loading the Kernel Driver
-* Loading the kernel module from the driver directory.  Use the pwm_channel from the GPIO list above.
+* Loading the kernel module from the driver directory.  Use the pwm_channel from the GPIO list above.  The following example applies to GPIO 14 and 18.
   > $ sudo insmod ./rp1_ws281x_pwm.ko pwm_channel=2
 * Loading the device tree overlay.  This will initialize the device.
   > $ sudo dtoverlay -d . rp1_ws281x_pwm
