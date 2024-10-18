@@ -60,7 +60,7 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
   > $ sudo insmod ./rp1_ws281x_pwm.ko pwm_channel=2
 * Loading the device tree overlay.  This will initialize the device.
   > $ sudo dtoverlay -d . rp1_ws281x_pwm
-* Setting up the GPIO (for GPIO 18).  Use the aX parameter from the GPIO list above.
+* Setting up the GPIO (for GPIO 18).  Use the GPIO number and aX parameter from the list above.
   > $ sudo pinctrl set 18 a2 pn
 
 ## Testing
