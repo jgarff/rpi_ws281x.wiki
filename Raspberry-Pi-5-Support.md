@@ -43,7 +43,7 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
   > $ ./dts.sh
 
 ## Choosing the correct PWM channel
-* Different pins are configure to use different PWM channels.  See the [RP1 Datasheet](https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf ).
+* Different pins are able to use different PWM channels in hardware.  See the [RP1 Datasheet](https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf ).
 * For convenience the following are the pin and channel settings
 
   | GPIO # | pinctrl | pwm_channel |
