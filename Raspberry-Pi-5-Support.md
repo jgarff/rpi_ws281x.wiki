@@ -14,8 +14,6 @@ Lastly, this project relates to electricity and electronic hardware.  I take no 
 for damage to person, property, Pi, LEDs, or anything else.  You need to know what you're doing.
 **As always, use at your own risk.**
 
-![](https://private-user-images.githubusercontent.com/8642203/375915128-9c19cc50-b49c-4f55-86f6-531fd4966ab5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg3NTg1MjEsIm5iZiI6MTcyODc1ODIyMSwicGF0aCI6Ii84NjQyMjAzLzM3NTkxNTEyOC05YzE5Y2M1MC1iNDljLTRmNTUtODZmNi01MzFmZDQ5NjZhYjUucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTAxMiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDEwMTJUMTgzNzAxWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZjQ0ZmUzNDM3MWMyNDJmNjc5ZDljN2M4ODY2MTQyYzUwNTM2MmUxODQ0YzVkOTAyNjZiZjg1ZWI1MzQ1YmFlZSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.T1dsoeEpPHyT_n9Ry_SC262Kr9fnmvbR70cfgvhXdxM)
-
 ## Requirements
 * Rasbperry Pi OS 64-bit
 * Repository pi5 branch
@@ -44,13 +42,26 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
 * Build the device tree overlay
   > $ ./dts.sh
 
+## Choosing the correct PWM channel
+* Different pins are configure to use different PWM channels.  See the [RP1 Datasheet](https://datasheets.raspberrypi.com/rp1/rp1-peripherals.pdf ).
+* For convenience the following are the pin and channel settings
+
+  | GPIO # | pinctrl | pwm_channel |
+  | ------ | --------| ----------- |
+  |     12 |      a0 |           0 |
+  |     13 |      a0 |           1 |
+  |     14 |      a0 |           2 |
+  |     15 |      a0 |           3 |
+  |     18 |      a2 |           2 |
+  |     19 |      a2 |           3 |
+
 ## Loading the Kernel Driver
-* Loading the kernel module from the driver directory.
-  > $ sudo insmod ./rp1_ws281x_pwm.ko
+* Loading the kernel module from the driver directory.  Use the pwm_channel from the GPIO list above.
+  > $ sudo insmod ./rp1_ws281x_pwm.ko pwm_channel=2
 * Loading the device tree overlay.  This will initialize the device.
   > $ sudo dtoverlay -d . rp1_ws281x_pwm
-* Setting up the GPIO (for GPIO 18).
-  > $ sudo pinctrl set 18 a3 pn
+* Setting up the GPIO (for GPIO 18).  Use the aX parameter from the GPIO list above.
+  > $ sudo pinctrl set 18 a2 pn
 
 ## Testing
 * From the base directory, build the library and test program
