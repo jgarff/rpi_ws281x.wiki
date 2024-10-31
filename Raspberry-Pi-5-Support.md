@@ -52,8 +52,8 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
   |     13 |      a0 |           1 |
   |     14 |      a0 |           2 |
   |     15 |      a0 |           3 |
-  |     18 |      a2 |           2 |
-  |     19 |      a2 |           3 |
+  |     18 |      a3 |           2 |
+  |     19 |      a3 |           3 |
 
 ## Loading the Kernel Driver
 * Loading the kernel module from the driver directory.  Use the pwm_channel from the GPIO list above.  The following example applies to GPIO 14 and 18.
@@ -61,7 +61,7 @@ for damage to person, property, Pi, LEDs, or anything else.  You need to know wh
 * Loading the device tree overlay.  This will initialize the device.
   > $ sudo dtoverlay -d . rp1_ws281x_pwm
 * Setting up the GPIO (for GPIO 18).  Use the GPIO number and aX parameter from the list above.
-  > $ sudo pinctrl set 18 a2 pn
+  > $ sudo pinctrl set 18 a3 pn
 
 ## Testing
 * From the base directory, build the library and test program
