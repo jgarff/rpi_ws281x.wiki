@@ -1,7 +1,7 @@
 # Experimental Raspberry Pi 5 Support
 Support for the Raspberry Pi 5 is now available.  Due to significant changes in the Raspberry Pi
-hardware, namely the RP1 chipset, a kernel module is now required.  Currently these instructions
-are for using GPIO 18.  Other pins and more channels will be added to the driver soon.
+hardware, namely the RP1 chipset, a kernel module is now required.  Concurrent channel support will
+be added soon.
 
 There has been significant demand for this feature.  I wanted to get something out as soon as I
 could, so not all features (all channels, inverted signal, etc.) are working yet.
